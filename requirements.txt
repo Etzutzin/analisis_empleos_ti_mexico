@@ -1,0 +1,6 @@
+selenium
+pandas
+streamlit
+plotly
+matplotlib
+webdriver-manager

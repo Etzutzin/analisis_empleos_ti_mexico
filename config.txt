@@ -1,0 +1,5 @@
+data-analyst
+data-scientist
+business-intelligence
+python
+sql
